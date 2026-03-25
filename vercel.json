@@ -1,0 +1,15 @@
+ {
+  "version": 2,
+  "builds": [
+    {
+      "src": "bai3.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "bai3.py"
+    }
+  ]
+}
